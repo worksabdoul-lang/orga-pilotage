@@ -1,0 +1,3 @@
+node_modules/
+db/orga_pilotage.db
+*.log
